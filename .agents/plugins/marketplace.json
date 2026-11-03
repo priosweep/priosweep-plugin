@@ -1,0 +1,20 @@
+{
+  "name": "priosweep",
+  "interface": {
+    "displayName": "Priosweep"
+  },
+  "plugins": [
+    {
+      "name": "priosweep",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

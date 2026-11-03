@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "priosweep": {
+      "type": "streamable-http",
+      "url": "https://priosweep.app/mcp"
+    }
+  }
+}

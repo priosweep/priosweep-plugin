@@ -1,0 +1,37 @@
+{
+  "name": "priosweep",
+  "version": "1.0.2",
+  "description": "Read Priosweep priorities, explain updates and prepare a current security briefing.",
+  "author": {
+    "name": "Priosweep",
+    "url": "https://priosweep.ai"
+  },
+  "homepage": "https://priosweep.ai",
+  "repository": "https://github.com/priosweep/priosweep-plugin",
+  "license": "MIT",
+  "keywords": [
+    "priosweep",
+    "security",
+    "dependencies",
+    "vulnerabilities",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "interface": {
+    "displayName": "Priosweep",
+    "shortDescription": "Read-only security priorities",
+    "longDescription": "Read Priosweep priorities, explain updates and prepare a current security briefing.",
+    "developerName": "Priosweep",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://priosweep.ai",
+    "supportURL": "https://priosweep.ai/support",
+    "privacyPolicyURL": "https://priosweep.ai/privacy",
+    "termsOfServiceURL": "https://priosweep.ai/terms",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "priosweep",
+  "owner": {
+    "name": "Priosweep",
+    "url": "https://priosweep.ai"
+  },
+  "description": "Priosweep plugins",
+  "plugins": [
+    {
+      "name": "priosweep",
+      "source": "./",
+      "description": "Read Priosweep priorities, explain updates and prepare a current security briefing."
+    }
+  ]
+}

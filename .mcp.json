@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "priosweep": {
+      "type": "http",
+      "url": "https://priosweep.app/mcp"
+    }
+  }
+}
