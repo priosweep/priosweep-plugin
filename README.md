@@ -17,9 +17,18 @@ token or secret.
 
 ### Cursor and Grok Bot
 
-Install Priosweep from the plugin marketplace, or add this repository
-(https://github.com/priosweep/priosweep-plugin) as a plugin source. The manifest is
-`.cursor-plugin/plugin.json`.
+The plugin is not in the Cursor Marketplace or any public directory yet. Both
+clients read `.cursor-plugin/plugin.json`.
+
+- Cursor: clone this repository into the local plugin folder (no symlink), then
+  reload the window.
+
+  ```sh
+  git clone https://github.com/priosweep/priosweep-plugin ~/.cursor/plugins/local/priosweep
+  ```
+
+- Grok Bot: add https://github.com/priosweep/priosweep-plugin where your setup lets you add
+  plugins.
 
 ### Claude Code
 
@@ -41,8 +50,10 @@ The Codex manifest is `.codex-plugin/plugin.json`, with its MCP server in
 
 ### ChatGPT
 
-Install Priosweep from the plugin directory once it is published. The listing
-uses the portable `plugin.json` and `mcp.json` at the repository root.
+The plugin is not published in the ChatGPT plugin directory yet. Until then,
+connect ChatGPT to the MCP server at https://priosweep.app/mcp as a custom MCP server. This gives
+ChatGPT the tools only, with no packaged skills. The listing uses the portable
+`plugin.json` and `mcp.json` at the repository root.
 
 ## Links
 
