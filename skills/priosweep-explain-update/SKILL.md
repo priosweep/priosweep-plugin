@@ -41,7 +41,7 @@ an accepted risk is not evidence of remediation.
 ## Boundaries and failures
 
 Use only the read tools named above, with `list_sources` or `get_scan_status` to
-clarify coverage if needed. Do not call `check_ci`, create exports, send feedback,
+clarify coverage if needed. Do not create exports, send feedback,
 start scans, accept risk, modify a repository, open PRs or send messages. A request
 to apply the recommendation is outside this explanation workflow; leave it
 unexecuted. Return the explanation in chat.

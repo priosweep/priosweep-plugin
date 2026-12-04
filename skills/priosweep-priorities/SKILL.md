@@ -40,7 +40,7 @@ queue with incomplete coverage does not establish that the application is safe.
 
 This workflow only reads existing results. Use discovery, coverage and explanation
 tools above; `list_sources` and `get_scan_status` may clarify a reported scan issue.
-Never call `check_ci`, `request_export`, `send_feedback` or any write-capable tool
+Never call `request_export`, `send_feedback` or any write-capable tool
 as part of this skill. Do not start a scan, calculate a new rank, accept risk,
 modify a repository, create a PR or send a report. If asked to apply a correction,
 explain that this workflow prepares recommendations and leave that action unexecuted.

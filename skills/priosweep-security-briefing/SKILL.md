@@ -44,7 +44,7 @@ count from this list. Accepted status does not mean a vulnerability was fixed.
 
 ## Boundaries
 
-Only use the read tools above. Do not call `check_ci`, start scans, recalculate
+Only use the read tools above. Do not start scans, recalculate
 scores, export files, accept risk, submit feedback, change a repository or open PRs.
 Do not email, post or schedule this briefing. If asked for those actions, leave
 them unexecuted as outside this workflow. Metering/audit are server responsibilities.
